@@ -39,7 +39,7 @@
 		"@types/uuid": "^10.0.0",
 		"@upstash/qstash": "^2.7.23",
 		"@vercel/toolbar": "^0.1.36",
-		"ajv": "^8.17.1",
+		"ajv": "^8.18.0",
 		"class-variance-authority": "^0.7.1",
 		"clsx": "^2.1.1",
 		"cmdk": "^1.0.0",
